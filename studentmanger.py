@@ -10,7 +10,7 @@ while True:
 
     choice = input("Enter Your Choice = ")
 
-    #Add Student
+    #Add Student this changed is done by me rishi 
     if choice == "1":
         name = input("Enter Student Name = ")
         marks = float(input("Enter Student Marks = "))
